@@ -3,12 +3,12 @@
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/theM00n21/theM00n21/main/assets/terminal.svg?v=57f316f81d" width="100%" alt="Profile summary"/>
+  <img src="https://raw.githubusercontent.com/theM00n21/theM00n21/main/assets/terminal.svg?v=2fc911e750" width="100%" alt="Profile summary"/>
 </p>
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/theM00n21/theM00n21/main/assets/languages.svg?v=468e9ac8bc" width="49%" alt="Languages across all repositories"/>
-  <img src="https://raw.githubusercontent.com/theM00n21/theM00n21/main/assets/activity.svg?v=8d350f7380" width="49%" alt="Contribution activity"/>
+  <img src="https://raw.githubusercontent.com/theM00n21/theM00n21/main/assets/activity.svg?v=64a202c8a3" width="49%" alt="Contribution activity"/>
 </p>
 
 <p align="center">
