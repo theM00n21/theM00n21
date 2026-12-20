@@ -1,14 +1,14 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/theM00n21/theM00n21/main/assets/header.svg?v=3276f54fdf" width="100%" alt="Viktor Reznov — Software Engineer"/>
+  <img src="https://raw.githubusercontent.com/theM00n21/theM00n21/main/assets/header.svg?v=606b741fe8" width="100%" alt="Viktor Reznov — Software Engineer"/>
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/theM00n21/theM00n21/main/assets/terminal.svg?v=89bf6396a8" width="100%" alt="Profile summary"/>
+  <img src="https://raw.githubusercontent.com/theM00n21/theM00n21/main/assets/terminal.svg?v=3d8ba36653" width="100%" alt="Profile summary"/>
 </p>
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/theM00n21/theM00n21/main/assets/languages.svg?v=6b3fc45276" width="49%" alt="Languages across all repositories"/>
-  <img src="https://raw.githubusercontent.com/theM00n21/theM00n21/main/assets/activity.svg?v=006e9aa614" width="49%" alt="Contribution activity"/>
+  <img src="https://raw.githubusercontent.com/theM00n21/theM00n21/main/assets/activity.svg?v=fd89059fab" width="49%" alt="Contribution activity"/>
 </p>
 
 <p align="center">
